@@ -20,6 +20,11 @@ const router = createRouter({
       component: () => import('../views/agent/AgentWorkspace.vue')
     },
     {
+      path: '/auto-fix',
+      name: 'auto-fix',
+      component: () => import('../views/auto-fix/AutoFixWorkspace.vue')
+    },
+    {
       path: '/settings',
       name: 'settings',
       component: () => import('../views/settings/AiSettings.vue')

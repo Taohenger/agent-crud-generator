@@ -30,6 +30,10 @@
             <el-icon><MagicStick /></el-icon>
             <template #title>AI 生成器</template>
           </el-menu-item>
+          <el-menu-item index="/auto-fix">
+            <el-icon><Tools /></el-icon>
+            <template #title>自动修复</template>
+          </el-menu-item>
           <el-menu-item index="/settings">
             <el-icon><Setting /></el-icon>
             <template #title>AI 配置</template>
